@@ -17,7 +17,7 @@ const services = [
     title: "Deep Clean (All-Inclusive)",
     badge: "First visit",
     items: [
-      "Everything in Standard",
+      "Everything in Standard, plus:",
       "Baseboards & trim",
       "Detail in kitchens/baths",
       "Inside oven & fridge",
