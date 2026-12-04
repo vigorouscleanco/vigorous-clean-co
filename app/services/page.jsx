@@ -61,8 +61,7 @@ export default function ServicesPage() {
     <div className="container-app py-14">
       <h1 className="text-3xl font-semibold">Our Services</h1>
       <p className="text-gray-600 mt-4 max-w-2xl">
-        Eco-friendly and pet-safe cleaning for homes, offices, and rentals. We price by square
-        footage per day — never by the hour.
+        Eco-friendly and pet-safe cleaning for homes, offices, and rentals. Transparent pricing based on square footage, not hourly estimates.
       </p>
 
       <div className="mt-8 grid md:grid-cols-3 gap-6">
